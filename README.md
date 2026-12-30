@@ -10,12 +10,12 @@ This repository demonstrates ID document recognition on iOS using the KBY-AI ID 
 
 ## Resources
 
-- **Online demo:** [web.kby-ai.com](https://web.kby-ai.com)
-- **Documentation:** [KBY-AI Help Center](https://docs.kby-ai.com/help/product/id-card-sdk)
-- **Docker Hub:** [kbyai/idcard-recognition](https://hub.docker.com/r/kbyai/idcard-recognition)
-- **Hugging Face:** [KBY-AI demo on Hugging Face](https://huggingface.co/spaces/kby-ai/IDCardRecognition)
-- **All products:** [KBY-AI product catalog](https://github.com/kby-ai/Product)
-- **KYC demo:** [KYC Verification Demo for Android](https://github.com/kby-ai/KYC-Verification-Demo-Android)
+- 🆔 **ID Document Liveness Detection (Linux):** [Try Here](https://web.kby-ai.com)   <span><img src="https://github.com/kby-ai/.github/assets/125717930/bcf351c5-8b7a-496e-a8f9-c236eb8ad59e" alt="badge" width="36" height="20"></span>
+- 🤗 **Hugging Face:** [Visit Here](https://huggingface.co/spaces/kby-ai/IDCardRecognition)  
+- 📚 **Products & Resources:** [Browse Here](https://github.com/kby-ai/Product)  
+- 🛟 **Help Center:** [Read Here](https://docs.kby-ai.com/help/product/id-card-sdk)  
+- 💼 **KYC Verification Demo (Android):** [Check It Out](https://github.com/kby-ai/KYC-Verification-Demo-Android)  
+- 🙋‍♀️ **Docker Hub:** [Explore Here](https://hub.docker.com/r/kbyai/idcard-recognition)  
 
 ## NIST FRTE Evaluation
 
@@ -63,11 +63,11 @@ Watch the [demo video on YouTube](https://www.youtube.com/watch?v=s3G3MzrdDXI) t
   | 7        | [ID Card Recognition - C#](https://github.com/kby-ai/IDCardRecognition-CSharp-.NET)        | Server-Windows |
   | 8        | [ID Card Liveness Detection - Linux](https://github.com/kby-ai/ID-Document-Liveness-Detection-Docker)        | Server-Linux |
 
-## Contact
+## 📞 Contact Us
 
 To request the SDK, contact the KBY-AI team:
 
-- **Email:** [contact@kby-ai.com](mailto:contact@kby-ai.com)
-- **Telegram:** [@kbyaisupport](https://t.me/kbyaisupport)
-- **WhatsApp:** [+1 (334) 840-2323](https://wa.me/+13348402323)
-- **Discord:** [KBY-AI Community](https://discord.gg/dRQgmnEDR)
+🧙 **Email:** [contact@kby-ai.com](mailto:contact@kby-ai.com)</br>
+🧙 **Telegram:** [@kbyaisupport](https://t.me/kbyaisupport)</br>
+🧙 **WhatsApp:** [+1 (334) 840-2323](https://wa.me/+13348402323)</br>
+🧙 **Discord:** [KBY-AI Community](https://discord.gg/dRQgmnEDR)</br>
